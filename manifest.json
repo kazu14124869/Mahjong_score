@@ -1,0 +1,23 @@
+{
+  "name": "雀ログ Pro - 麻雀スコア・チップ管理",
+  "short_name": "雀ログ Pro",
+  "description": "麻雀のスコア・順位ウマ・チップ収支を記録・集計できるアプリ",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#064e3b",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./mahjong-original-based-128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "./mahjong-original-based-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
